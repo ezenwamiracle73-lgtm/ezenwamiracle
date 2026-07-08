@@ -17,6 +17,7 @@ i enjoy building practical cyber security projects that demonstrate real world s
 - |Osint invstigation| conducted an osint investigation|coming soon|
 - |..................|.................................|...........|
 - |Log analysis| Analysed IIS and windows Events logs to identify attack|coming soon|
+- |Malware Analysis| completed a Malware Analysis project| https://github.com/ezenwamiracle73-lgtm/Malware-Analysis|
 
 - ## SKILLS
 - ### OPERATING SYSTEM
